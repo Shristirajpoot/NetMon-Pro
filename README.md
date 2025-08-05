@@ -1,32 +1,42 @@
-## NetWatch
+# 📡 NetMon-Pro
 
-`NetWatch` - Tool designed to monitors network connections and logs new connections. It displays information about the established connections.
+A **real-time network monitoring and connection logging tool** designed for security enthusiasts and developers.  
+NetMon-Pro provides deep insights into network activity, logs new connections with timestamps, and delivers a clean, automated workflow for network diagnostics.
 
-Ensure `netstat` command is available. You can install it using the following command:
+---
 
-```sudo apt install net-tools```
+## 🚀 Features
+- 🔍 **Real-Time Monitoring:** Tracks active network connections using `netstat` with continuous updates.
+- 🛡 **Security-Oriented Logging:** Logs IP addresses, ports, and connection details in an easily auditable format.
+- 🌐 **Time-Zone Aware:** Automatically adjusts timestamps to your local timezone.
+- 📊 **Connection History:** Saves detailed logs (`access.log`) for post-analysis.
+- 💻 **Cross-Platform Ready:** Tested on Linux & Windows (Git Bash/Powershell with Python 3).
 
-### Requirements
-- Python 3.x
-- Unix-like operating system (tested on Ubuntu 20.04)
+---
 
-### Usage
+## 🛠 Tech Stack
+- **Language:** Python 3.x  
+- **OS Compatibility:** Linux, macOS, Windows (via Git Bash or WSL)  
+- **Dependencies:**  
+  ```bash
+  pip install -r requirements.txt
+System Tool: netstat (ensure it’s installed: sudo apt install net-tools)
+``
+## 📂 Installation & Usage
+  ```bash
+# Clone the repo
+git clone https://github.com/Shristirajpoot/NetMon-Pro.git
+cd NetMon-Pro
 
-1. Clone the repository:
+# Install dependencies
+pip install -r requirements.txt
 
-```git clone https://github.com/ChrishSec/NetWatch.git```
+# Run the tool
+python NetWatch.py -timezone "Asia/Kolkata"
 
-2. Install the required dependencies:
-
-```pip3 install -r requirements.txt```
-
-3. Run the NetWatch.py:
-
-```python3 NetWatch.py -timezone <YOUR_TIMEZONE>```
-
-Replace ```<YOUR_TIMEZONE>``` with the desired timezone (e.g., "SG").
-
-### Screenshots
+  ```
+Replace "Asia/Kolkata" with your desired timezone.
+### 📸 Screenshots
 
 ![Screenshot 1](screenshots/screenshot_1.png)
 ![Screenshot 2](screenshots/screenshot_2.png)
@@ -42,4 +52,4 @@ This tool is released under the GNU General Public License v3.0. Everyone is per
 
 ## Author
 
-This tool was developed by [ChrishSec](https://github.com/ChrishSec). Feel free to fork, modify, and distribute it. If you have any questions or suggestions, please reach out to the author on [Telegram](https://t.me/ChrishSec).
+This tool was developed by [Shristirajpoot](https://github.com/Shristirajpoot). Feel free to fork, modify, and distribute it. If you have any questions or suggestions, 
